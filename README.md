@@ -11,6 +11,7 @@
   <tr><td>3</td><td>Практическая работа №3</td><td><a href="УП/pr3-kontent-marketing.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №4</td><td><a href="УП/pr4-smm.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №5</td><td><a href="УП/pr5_adaptiv.pdf">открыть</a></td></tr>
+  <tr><td>3</td><td>Практическая работа №6</td><td><a href="УП/pr6-email-marketing.pdf">открыть</a></td></tr>
 </table>
 
 ## Практические работы

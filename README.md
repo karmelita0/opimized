@@ -23,6 +23,7 @@
   <tr><td>1</td><td>Практическая работа №7: Long-polling</td><td><a href="Практические работы/long-polling.pdf">открыть</a></td></tr>
   <tr><td>1</td><td>Практическая работа №14</td><td><a href="Практические работы/pr14.pdf">открыть</a></td></tr>
   <tr><td>1</td><td>Практическая работа №15</td><td><a href="Практические работы/pr15.pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Практическая работа №16</td><td><a href="Практические работы/pr-ankor.pdf">открыть</a></td></tr>
 </table>
 ## Лабортаорные работы
 <table border="1" cellpadding="6" cellspacing="0">
